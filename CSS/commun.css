@@ -1,0 +1,182 @@
+:root {
+    /* Variables pour charte graphique */
+    /* Couleurs */
+    --fond: white;
+    --police: black;
+    --fonce: rgb(26, 166, 212);
+    --fonce2: rgb(0, 255, 85);
+}
+
+/* ----- setting de base */
+a:link {
+    text-decoration: none;
+}
+
+
+a:visited {
+    text-decoration: none;
+}
+
+
+a:hover {
+    text-decoration: none;
+}
+
+
+a:active {
+    text-decoration: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana;
+    font-size: 100%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    padding: 0px;
+    min-height: 100vh;
+    height:100%;
+    background-color: var(--fond);
+    overflow-y: scroll;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+/* ----- setting de scrollbar */
+body::-webkit-scrollbar {
+    width: 3px;
+}
+
+body::-webkit-scrollbar-track {
+    background: var(--fond);
+}
+
+body::-webkit-scrollbar-thumb {
+    background: var(--fonce);
+    border-radius: 40px;
+}
+/* ----- setting de scrollbar */
+/* ----- fin des setting de base */
+
+
+/* ----- setting du header */
+
+#Bandeau_Superieur {
+    display:flex;
+    justify-content: center;
+    padding:25px 0px; /* top bottom / right left */
+    font-size: 2rem;
+}
+
+#Navbar ul {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    list-style: none;
+    padding:15px 0px;
+    font-size: 1.5rem;
+    border-top: solid var(--police) 1px;
+}
+
+#Navbar ul a {
+    color : var(--fonce);
+}
+
+#Navbar ul li a {
+    display: block;
+    position: relative;
+    padding: 15px;
+    text-decoration: none;
+    color: var(--fonce);
+}
+
+#Navbar ul li a:after,
+#Navbar ul li a:before {
+  transition: all .5s;
+}
+  
+#Navbar ul li a:after {
+    position: absolute;
+    margin: auto;
+    content: '';
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 0%;
+    content: '';
+    background: var(--police);
+    height: 1px;
+}
+
+#Navbar ul li a:hover:after {
+    z-index: -10;
+    animation: fill 1s forwards;
+    -webkit-animation: fill 1s forwards;
+    -moz-animation: fill 1s forwards;
+    opacity: 1;
+    width:100%;
+}
+
+/* ----- fin des setting de base */
+
+/* ----- setting du formulaire */
+
+#formulaire {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#formulaire input {
+    margin-bottom: 10px;
+}
+
+#conteneurForm {
+    display: flex;
+    border-radius: 25px;
+    background: rgb(0,170,189);
+    background: linear-gradient(90deg, rgba(0,170,189,1) 0%, rgba(0,188,169,1) 100%);
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;  
+}
+
+#champs {
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    padding:20px 25px 10px 20px; /* top right bottom left*/
+}
+
+#aliments {
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    padding:20px 20px 10px 25px; /* top right bottom left*/
+}
+
+#btnsubmit {
+    margin-top:auto;
+    margin-bottom: auto;
+    padding: 7px 15px;
+    border-radius: 10px;
+    transition-duration: 0.4s;
+    transition: 300ms ease-in-out;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;
+    background-color: #FF6346;
+}
+
+#btnsubmit:hover {
+    border-color: white;
+    background-color: green;
+    color: white;
+    transform:scale(1.2);
+}
+/* ----- fin des setting du formulaire */
