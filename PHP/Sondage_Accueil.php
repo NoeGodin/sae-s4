@@ -36,9 +36,9 @@ require "connectSQL.php";
      <input type=text list=browsers >
           <datalist id=browsers >
                <?php
-                    $sql="select convert(alim_nom_fr using utf8) as res from aliments";
+                    $sql="select alim_nom_fr from aliments";
                     foreach ($connexion->query($sql) as $row) {
-                         echo "<option value='$row[res]'/>";
+                         echo "<option value='$row[alim_nom_fr]'/>";
                     }
                ?>
           </datalist>
