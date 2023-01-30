@@ -33,14 +33,13 @@ require "connectSQL.php";
                <p>blablabla</p>
           </div>
      </div>
-     <input type=text list=browsers >
-          <datalist id=browsers >
+          <select id=browsers >
                <?php
-                    $sql="select alim_nom_fr from aliments";
+                    $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                     foreach ($connexion->query($sql) as $row) {
-                         echo "<option value='$row[alim_nom_fr]'/>";
+                         echo "<option value=".$row["im_code"].">".$row["alim_nom_fr"];
                     }
                ?>
-          </datalist>
+          </select>
    </body>
 </html>
