@@ -12,6 +12,8 @@ require "connectSQL.php";
 	  <!-- Notre CSS -->
       <link rel="stylesheet" type="text/css" href="../CSS/commun.css"/>
 	  <!-- Notre JavaScript -->
+       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+       <script defer src="../js/Background.js"></script>
    </head>
    <header>
      <div id="Bandeau_Superieur">
