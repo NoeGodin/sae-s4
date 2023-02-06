@@ -15,7 +15,7 @@ require "connectSQL.php";
     <link rel="stylesheet" type="text/css" href="../CSS/commun.css" />
     <!-- Notre JavaScript -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-     <script defer src="../js/Background.js"></script>
+    <script defer src="../js/Background.js"></script>
 </head>
 <header>
     <div id="Bandeau_Superieur">
@@ -34,8 +34,10 @@ require "connectSQL.php";
     <form id="formulaire" action="../PHP/Sondage_Participer.php" method="post">
         <div id="conteneurForm">
             <div id="champs">
-                <label for="SNomUtilisateur">Nom d'utilisateur :</label>
-                <input class="champ" id="SNomUtilisateur" name="SNomUtilisateur" type="text" placeholder="ArmandoFan123" value="1"/>
+                <label for="SNomUtilisateur">Nom :</label>
+                <input class="champ" id="SNom" name="SNom" type="text" placeholder="Brette" value="1"/>
+                <label for="SNom">Prénom :</label>
+                <input class="champ" id="SPrenom" name="SPrenom" type="text" placeholder="Fan de" value="1"/>
                 <label for="sDateNaissance">Date de naissance :</label>
                 <input class="champ" id="sDateNaissance" name="sDateNaissance" type="text" placeholder="04/04/2003"
                     onfocus="(this.type='date')" onfocusout="(this.type='text')"  value="1"/>
