@@ -43,6 +43,10 @@ body {
     height:100%;
     background-color: var(--fond);
     overflow-y: scroll;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
 }
 
 *,

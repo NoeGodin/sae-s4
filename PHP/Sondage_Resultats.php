@@ -33,14 +33,49 @@ require "connectSQL.php";
 <div id="Contenu_Page">
      <div id="Desc_Page">
           <?php
-          $sql = "SELECT * FROM resultats";
+          $sql = "SELECT Count(*), A.alim_nom_fr
+          FROM
+          (
+          select Prenom, Aliment1
+          FROM resultats R
+          union all
+          select Prenom, Aliment2
+          FROM resultats R
+          union all
+          select Prenom, Aliment3
+          FROM resultats R
+          union all
+          select Prenom, Aliment4
+          FROM resultats R
+          union all
+          select Prenom, Aliment5
+          FROM resultats R
+          union all
+          select Prenom, Aliment6
+          FROM resultats R
+          union all
+          select Prenom, Aliment7
+          FROM resultats R
+          union all
+          select Prenom, Aliment8
+          FROM resultats R
+          union all
+          select Prenom, Aliment9
+          FROM resultats R
+          union all
+          select Prenom, Aliment10
+          FROM resultats R
+          ) R
+          RIGHT JOIN aliments A ON R.Aliment1 = A.im_code
+          GROUP BY  A.alim_nom_fr
+          ORDER BY Count(*) DESC";
           $stmt = $connexion->prepare($sql);
           $stmt->execute();
 
           // Afficher les données
           $result = $stmt->fetchAll();
           foreach ($result as $row) {
-               echo '<p>' . $row['Nom'] . ' ' . $row['Prénom'] . ' ' . $row['Adresse'] . '</p>';
+               echo '<p>' . $row['Count(*)'] . ' ' . $row['alim_nom_fr'] . '</p>';
           }
 
           ?>
