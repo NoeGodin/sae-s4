@@ -35,18 +35,18 @@ require "connectSQL.php";
         <div id="conteneurForm">
             <div id="champs">
                 <label for="SNomUtilisateur">Nom d'utilisateur :</label>
-                <input class="champ" id="SNomUtilisateur" name="SNomUtilisateur" type="text" placeholder="ArmandoFan123" />
+                <input class="champ" id="SNomUtilisateur" name="SNomUtilisateur" type="text" placeholder="ArmandoFan123" value="1"/>
                 <label for="sDateNaissance">Date de naissance :</label>
                 <input class="champ" id="sDateNaissance" name="sDateNaissance" type="text" placeholder="04/04/2003"
-                    onfocus="(this.type='date')" onfocusout="(this.type='text')" />
+                    onfocus="(this.type='date')" onfocusout="(this.type='text')"  value="1"/>
                 <label for="sAdresse">Adresse :</label>
-                <input class="champ" id="sAdresse" name="sAdresse" type="text" placeholder="41, avenue Raphaël" />
+                <input class="champ" id="sAdresse" name="sAdresse" type="text" placeholder="41, avenue Raphaël"  value="1"/>
                 <label for="sCodePostal">Code postal :</label>
-                <input class="champ" id="sCodePostal" name="sCodePostal" type="number" placeholder="75002" />
+                <input class="champ" id="sCodePostal" name="sCodePostal" type="number" placeholder="75002"  value="1"/>
                 <label for="sVille">Ville :</label>
-                <input class="champ" id="sVille" name="sVille" type="text" placeholder="Paris" />
+                <input class="champ" id="sVille" name="sVille" type="text" placeholder="Paris"  value="1"/>
                 <label for="sTelephone">Numéro de téléphone :</label>
-                <input class="champ" id="sTelephone" name="sTelephone" type="tel" placeholder="+33 1 23 45 67 89" />
+                <input class="champ" id="sTelephone" name="sTelephone" type="tel" placeholder="+33 1 23 45 67 89"  value="1"/>
                 <button type="submit" id="btnsubmit">Envoyer</button>
             </div>
             <div id="aliments">
@@ -60,7 +60,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment2">Aliment favori n°2 :</label>
-                <select id=sAliment2 name="sAliment2">
+                <select id=sAliment2 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -69,7 +69,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment3">Aliment favori n°3 :</label>
-                <select id=sAliment3 name="sAliment3">
+                <select id=sAliment3 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -78,7 +78,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment4">Aliment favori n°4 :</label>
-                <select id=sAliment4 name="sAliment4">
+                <select id=sAliment4 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -87,7 +87,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment5">Aliment favori n°5 :</label>
-                <select id=sAliment5 name="sAliment5">
+                <select id=sAliment5 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -96,7 +96,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment6">Aliment favori n°6 :</label>
-                <select id=sAliment6 name="sAliment6">
+                <select id=sAliment6 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -105,7 +105,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment7">Aliment favori n°7 :</label>
-                <select id=sAliment7 name="sAliment7">
+                <select id=sAliment7 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -114,7 +114,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment8">Aliment favori n°8 :</label>
-                <select id=sAliment8 name="sAliment8">
+                <select id=sAliment8 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -123,7 +123,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment9">Aliment favori n°9 :</label>
-                <select id=sAliment9 name="sAliment9">
+                <select id=sAliment9 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -132,7 +132,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment10">Aliment favori n°10 :</label>
-                <select id=sAliment10 name="sAliment10">
+                <select id=sAliment10 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -151,6 +151,6 @@ require "connectSQL.php";
 </div>
 
 <body>
-</body>
+</body> 
 
 </html>
