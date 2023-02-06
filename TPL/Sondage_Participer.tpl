@@ -62,7 +62,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment2">Aliment favori n°2 :</label>
-                <select id=sAliment2 name="sAliment2" >
+                <select id=sAliment2 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -71,7 +71,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment3">Aliment favori n°3 :</label>
-                <select id=sAliment3 name="sAliment3" >
+                <select id=sAliment3 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -80,7 +80,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment4">Aliment favori n°4 :</label>
-                <select id=sAliment4 name="sAliment4" >
+                <select id=sAliment4 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -89,7 +89,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment5">Aliment favori n°5 :</label>
-                <select id=sAliment5 name="sAliment5" >
+                <select id=sAliment5 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -98,7 +98,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment6">Aliment favori n°6 :</label>
-                <select id=sAliment6 name="sAliment6" >
+                <select id=sAliment6 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -107,7 +107,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment7">Aliment favori n°7 :</label>
-                <select id=sAliment7 name="sAliment7" >
+                <select id=sAliment7 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -116,7 +116,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment8">Aliment favori n°8 :</label>
-                <select id=sAliment8 name="sAliment8" >
+                <select id=sAliment8 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -125,7 +125,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment9">Aliment favori n°9 :</label>
-                <select id=sAliment9 name="sAliment9" >
+                <select id=sAliment9 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
@@ -134,7 +134,7 @@ require "connectSQL.php";
                     ?>
                 </select>
                 <label for="sAliment10">Aliment favori n°10 :</label>
-                <select id=sAliment10 name="sAliment10" >
+                <select id=sAliment10 >
                     <?php
                         $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
                         foreach ($connexion->query($sql) as $row) {
