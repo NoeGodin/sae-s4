@@ -40,7 +40,7 @@ require "connectSQL.php";
           // Afficher les données
           $result = $stmt->fetchAll();
           foreach ($result as $row) {
-               echo '<p>' . $row['Nom'] . ' ' . $row['Prénom'] . ' ' . $row['Adresse'] . '</p>';
+               echo '<p>' . $row['Nom'] . ' ' . $row['Prenom'] . ' ' . $row['Adresse'] . '</p>';
           }
 
           ?>

@@ -2,12 +2,12 @@
 
 require('fonctions.php');
 $message ="";
-$url = "../PHP/Sondage_Accueil.php";
+$url = "Sondage_Accueil.php";
 
 $champs = array("SNomUtilisateur", "sDateNaissance", "sAdresse", "sCodePostal", "sVille", "sTelephone", 
 "sAliment1","sAliment2","sAliment3","sAliment4","sAliment5","sAliment6","sAliment7","sAliment8","sAliment9","sAliment10");
 
-require("../HTML/Sondage_Participer.tpl");
+require("../TPL/Sondage_Participer.tpl");
 
 if (tousChampsValides($champs)) {
     $message = "nom et mdp set";

@@ -22,7 +22,7 @@ require "connectSQL.php";
 
      <div id="Navbar">
         <ul>
-            <li><a href="../HTML/Sondage_Participer.html" title="Page pour participer au sondage">Participer au sondage</a></li>
+            <li><a href="Sondage_Participer.php" title="Page pour participer au sondage">Participer au sondage</a></li>
             <li><a href="Sondage_Resultats.php" title="Page pour consulter les résultats du sondage">Consulter les résultats du sondage</a></li>
         </ul>
      </div>
@@ -35,13 +35,5 @@ require "connectSQL.php";
                <p>blablabla</p>
           </div>
      </div>
-          <select id=browsers >
-               <?php
-                    $sql="select alim_nom_fr, im_code from aliments order by alim_nom_fr ASC";
-                    foreach ($connexion->query($sql) as $row) {
-                         echo "<option value=".$row["im_code"].">".$row["alim_nom_fr"];
-                    }
-               ?>
-          </select>
    </body>
 </html>
