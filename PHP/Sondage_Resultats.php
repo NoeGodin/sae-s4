@@ -24,8 +24,8 @@ require "connectSQL.php";
 
      <div id="Navbar">
           <ul>
-               <li><a href="../PHP/Sondage_Accueil.php" title="Page d'accueil">Revenir à la page d'accueil</a></li>
-               <li><a href="Sondage_Participer.html" title="Page pour participer au sondage">Participer au sondage</a>
+               <li><a href="Sondage_Accueil.php" title="Page d'accueil">Revenir à la page d'accueil</a></li>
+               <li><a href="Sondage_Participer.php" title="Page pour participer au sondage">Participer au sondage</a>
                </li>
           </ul>
      </div>
