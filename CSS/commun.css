@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
+
 :root {
     /* Variables pour charte graphique */
     /* Couleurs */
@@ -34,7 +36,7 @@ a:active {
 
 body {
     color : var(--police);
-    font-family: Verdana;
+    font-family: 'Abril Fatface', cursive;
     font-size: 100%;
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -127,6 +129,13 @@ body::-webkit-scrollbar-thumb {
     width:100%;
 }
 
+#Desc_Page {
+    margin-top:3%;
+    margin-left:2%;
+    text-align: justify;
+    font-size:1.3rem;
+}
+
 /* ----- fin des setting de base */
 
 /* ----- setting du formulaire */
@@ -179,5 +188,24 @@ body::-webkit-scrollbar-thumb {
     background-color: green;
     color: white;
     transform:scale(1.2);
+}
+/* ----- fin des setting du formulaire */
+/* ----- setting page resultat */
+.Colresultat {
+    font-size: 1.5rem;
+    padding:10px;
+}
+
+#Tabresultat {
+    margin-top:3%;
+    background: linear-gradient(90deg, rgba(0,170,189,1) 0%, rgba(0,188,169,1) 100%);
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;  
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left:auto;
+    margin-right:auto;
+    width:fit-content;
+    border-radius:15px;
 }
 /* ----- fin des setting du formulaire */

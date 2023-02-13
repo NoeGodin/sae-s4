@@ -32,6 +32,7 @@ require "connectSQL.php";
 </header>
 <div id="Contenu_Page">
      <div id="Desc_Page">
+          <p>Cette page classifie les aliments préférés des personnes ayant participé au sondage en fonction du nombre de mentions.</p>
           <?php
           $sql = "SELECT Count(*), A.alim_nom_fr
           FROM
@@ -68,17 +69,20 @@ require "connectSQL.php";
           ) R
           RIGHT JOIN aliments A ON R.Aliment1 = A.im_code
           GROUP BY  A.alim_nom_fr
-          ORDER BY Count(*) DESC";
+          ORDER BY Count(*) DESC, A.alim_nom_fr ASC limit 10";
           $stmt = $connexion->prepare($sql);
           $stmt->execute();
 
           // Afficher les données
-          $result = $stmt->fetchAll();
-          foreach ($result as $row) {
-               echo '<p>' . $row['Count(*)'] . ' ' . $row['alim_nom_fr'] . '</p>';
-          }
-
+          $result = $stmt->fetchAll()
           ?>
+          <div id="Tabresultat">
+          <?php
+          foreach ($result as $row) {
+               echo '<p class="Colresultat">' . '<span style=color:red;text-decoration:underline>' . $row['Count(*)'] .'</span>'. ' ' . $row['alim_nom_fr'] . '</p>';
+          }
+          ?>
+          </div>
      </div>
 </div>
 
