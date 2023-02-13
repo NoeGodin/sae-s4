@@ -192,8 +192,11 @@ body::-webkit-scrollbar-thumb {
 /* ----- fin des setting du formulaire */
 /* ----- setting page resultat */
 .Colresultat {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     padding:10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 
 #Tabresultat {
@@ -202,10 +205,9 @@ body::-webkit-scrollbar-thumb {
     box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;  
     display:flex;
     flex-direction: column;
-    align-items: center;
     margin-left:auto;
     margin-right:auto;
-    width:fit-content;
+    width:40%;
     border-radius:15px;
 }
 /* ----- fin des setting du formulaire */

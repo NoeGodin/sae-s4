@@ -77,9 +77,20 @@ require "connectSQL.php";
           $result = $stmt->fetchAll()
           ?>
           <div id="Tabresultat">
+               <div class="Colresultat" style=border-bottom:solid black 1px;>
+                    <p>Classement :</p>
+                    <p>Aliment :</p>
+                    <p>Nombre mentions :</p>
+               </div>
           <?php
+          $counter = 1;
           foreach ($result as $row) {
-               echo '<p class="Colresultat">' . '<span style=color:red;text-decoration:underline>' . $row['Count(*)'] .'</span>'. ' ' . $row['alim_nom_fr'] . '</p>';
+               echo '<div class="Colresultat">'
+                         . '<p>' . '<span style=color:red;text-decoration:underline>' . $counter . '</span>' .'</p>'
+                         . '<p>' . ' ' . $row['alim_nom_fr'] . '</p>' 
+                         . '<p>' . ' ' . $row['Count(*)'] . '</p>'
+                    . '</div>';
+               $counter++;
           }
           ?>
           </div>
