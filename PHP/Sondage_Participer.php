@@ -1,9 +1,9 @@
 <?php
 
 require('fonctions.php');
+
 require("../TPL/Sondage_Participer.tpl");
 
-$message ="";
 $url = "Sondage_Accueil.php";
 
 $champs = array("SNom", "SPrenom", "sDateNaissance", "sAdresse", "sCodePostal", "sVille", "sTelephone", 
@@ -11,13 +11,14 @@ $champs = array("SNom", "SPrenom", "sDateNaissance", "sAdresse", "sCodePostal", 
 
 require("connectSQL.php");
 
-if (tousChampsValides($champs)) {
-    $message = "nom et mdp set";
-    ajouterSondageDansBD($champs);
-    echo "Votre participation a été prise en compte !";
-}
-else {
-    echo "au revoir";
+function checkForm($champs) {
+    if (tousChampsValides($champs)) {
+        ajouterSondageDansBD($champs);
+        echo " <div id='message'>Votre participation a été prise en compte !</div>";
+    }
+    else {
+        echo "<div id='message'>Champs invalides</div>";
+    }
 }
 
 function champValide($champ) {
@@ -27,7 +28,6 @@ function champValide($champ) {
 function tousChampsValides($champs) {
     foreach ($champs as $valeur) {
         if (!champValide($valeur)) {
-            echo "tousChampsValides false";
             return false;
         }
     }
