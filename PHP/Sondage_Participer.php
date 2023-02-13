@@ -1,15 +1,12 @@
 <?php
 
 require('fonctions.php');
-
+require("connectSQL.php");
 require("../TPL/Sondage_Participer.tpl");
-
-$url = "Sondage_Accueil.php";
 
 $champs = array("SNom", "SPrenom", "sDateNaissance", "sAdresse", "sCodePostal", "sVille", "sTelephone", 
 "sAliment1","sAliment2","sAliment3","sAliment4","sAliment5","sAliment6","sAliment7","sAliment8","sAliment9","sAliment10");
 
-require("connectSQL.php");
 
 function checkForm($champs) {
     if (tousChampsValides($champs)) {
