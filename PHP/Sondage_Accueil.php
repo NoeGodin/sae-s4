@@ -30,9 +30,9 @@ require "connectSQL.php";
    <body>
      <div id="Contenu_Page">
           <div id="Desc_Page">
-               <p>blablabla qui on est</p>
-               <p>blabla ce que contient les deux pages</p>
-               <p>blablabla</p>
+               <p>Cette partie du site est consacrée aux sondages</p>
+               <p>Vous trouverez un sondage permettant de voter pour vos 10 aliments préférés en cliquant sur l'onglet : <span style=text-decoration:underline><a href="Sondage_Participer.php" title="Page pour participer au sondage" style=color:white>"Participer au sondage".</a></span></p>
+               <p>Vous pouvez également consulter les résultats de ce même sondage en cliquant sur l'onglet <span style=text-decoration:underline><a href="Sondage_Resultats.php" title="Page pour consulter les résultats du sondage" style=color:white>"Consulter les résultats du sondage".</a></span></p>
           </div>
      </div>
    </body>

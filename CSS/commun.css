@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
+@import url('https://fonts.cdnfonts.com/css/nexa-bold');
 
 :root {
     /* Variables pour charte graphique */
@@ -36,7 +36,7 @@ a:active {
 
 body {
     color : var(--police);
-    font-family: 'Abril Fatface', cursive;
+    font-family: 'Nexa', sans-serif;
     font-size: 100%;
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -132,9 +132,16 @@ body::-webkit-scrollbar-thumb {
 #Desc_Page {
     margin-top:3%;
     margin-left:2%;
+    margin-right:2%;
     text-align: justify;
     font-size:1.3rem;
 }
+
+#Desc_Page p {
+    padding-bottom: 1%;
+    word-break: break-word  ;
+}
+
 
 /* ----- fin des setting de base */
 
@@ -200,7 +207,7 @@ body::-webkit-scrollbar-thumb {
 }
 
 #Tabresultat {
-    margin-top:3%;
+    margin-top:1%;
     background: linear-gradient(90deg, rgba(0,170,189,1) 0%, rgba(0,188,169,1) 100%);
     box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;  
     display:flex;
@@ -209,5 +216,14 @@ body::-webkit-scrollbar-thumb {
     margin-right:auto;
     width:40%;
     border-radius:15px;
+}
+
+/******************* Media Queries *********************/
+@media all and (max-width: 1100px) {
+
+    #Tabresultat {
+        margin-top: 3%;
+        width:80%;
+    }
 }
 /* ----- fin des setting du formulaire */

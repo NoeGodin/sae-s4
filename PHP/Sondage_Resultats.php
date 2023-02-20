@@ -32,7 +32,7 @@ require "connectSQL.php";
 </header>
 <div id="Contenu_Page">
      <div id="Desc_Page">
-          <p>Cette page classifie les aliments préférés des personnes ayant participé au sondage en fonction du nombre de mentions.</p>
+          <p style="text-align: center;">Cette page classifie les aliments préférés des personnes ayant participé au sondage en fonction du nombre de mentions.</p>
           <?php
           $sql = "SELECT Count(*), A.alim_nom_fr
           FROM
@@ -78,7 +78,7 @@ require "connectSQL.php";
           ?>
           <div id="Tabresultat">
                <div class="Colresultat" style=border-bottom:solid black 1px;>
-                    <p>Classement :</p>
+                    <p><span style=color:red;text-decoration:underline>Classement :</span></p>
                     <p>Aliment :</p>
                     <p>Nombre mentions :</p>
                </div>
