@@ -1,6 +1,7 @@
 <?php
 require "connectSQL.php";
 ?>
+
 <!DOCTYPE HTML>
 <html lang="fr">
 

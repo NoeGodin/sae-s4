@@ -1,6 +1,3 @@
-<?php 
-require "connectSQL.php";
-?>
 <!DOCTYPE HTML>
 <html lang="fr">
    <head>
@@ -10,10 +7,10 @@ require "connectSQL.php";
       <meta name="viewport" content="width=device-width, height=device-height" />
       <meta name="description" content="Page permettant aux visiteurs de consulter / participer au sondage recueillant les aliments favoris des répondants">
 	  <!-- Notre CSS -->
-      <link rel="stylesheet" type="text/css" href="../CSS/commun.css"/>
+      <link rel="stylesheet" type="text/css" href="../../Vue/CSSilazdhaziudhazdodna/commun.css"/>
 	  <!-- Notre JavaScript -->
        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-       <script defer src="../js/Background.js"></script>
+       <script defer src="../JS/Background.js"></script>
    </head>
    <header>
      <div id="Bandeau_Superieur">
