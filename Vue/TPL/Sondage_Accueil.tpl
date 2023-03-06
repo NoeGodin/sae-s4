@@ -7,10 +7,10 @@
       <meta name="viewport" content="width=device-width, height=device-height" />
       <meta name="description" content="Page permettant aux visiteurs de consulter / participer au sondage recueillant les aliments favoris des répondants">
 	  <!-- Notre CSS -->
-      <link rel="stylesheet" type="text/css" href="../../Vue/CSSilazdhaziudhazdodna/commun.css"/>
+      <link rel="stylesheet" type="text/css" href="../Vue/CSS/commun.css"/>
 	  <!-- Notre JavaScript -->
        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-       <script defer src="../JS/Background.js"></script>
+       <script defer src="../Vue/JS/Background.js"></script>
    </head>
    <header>
      <div id="Bandeau_Superieur">
@@ -19,8 +19,8 @@
 
      <div id="Navbar">
         <ul>
-            <li><a href="Sondage_Participer.php" title="Page pour participer au sondage">Participer au sondage</a></li>
-            <li><a href="Sondage_Resultats.php" title="Page pour consulter les résultats du sondage">Consulter les résultats du sondage</a></li>
+            <li><a href="../Controleur/index.php?controle=Participer" title="Page pour participer au sondage">Participer au sondage</a></li>
+            <li><a href="../Controleur/index.php?controle=Resultats" title="Page pour consulter les résultats du sondage">Consulter les résultats du sondage</a></li>
         </ul>
      </div>
    </header>
@@ -28,8 +28,8 @@
      <div id="Contenu_Page">
           <div id="Desc_Page">
                <p>Cette partie du site est consacrée aux sondages</p>
-               <p>Vous trouverez un sondage permettant de voter pour vos 10 aliments préférés en cliquant sur l'onglet : <span style=text-decoration:underline><a href="Sondage_Participer.php" title="Page pour participer au sondage" style=color:white>"Participer au sondage".</a></span></p>
-               <p>Vous pouvez également consulter les résultats de ce même sondage en cliquant sur l'onglet <span style=text-decoration:underline><a href="Sondage_Resultats.php" title="Page pour consulter les résultats du sondage" style=color:white>"Consulter les résultats du sondage".</a></span></p>
+               <p>Vous trouverez un sondage permettant de voter pour vos 10 aliments préférés en cliquant sur l'onglet : <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Participer" title="Page pour participer au sondage" style=color:white>"Participer au sondage".</a></span></p>
+               <p>Vous pouvez également consulter les résultats de ce même sondage en cliquant sur l'onglet <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Resultats" title="Page pour consulter les résultats du sondage" style=color:white>"Consulter les résultats du sondage".</a></span></p>
           </div>
      </div>
    </body>

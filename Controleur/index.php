@@ -1,7 +1,7 @@
 <?php
 
-$controle = isset($_GET['controle']) ? $_GET['controle'] : "Sondage_Accueil";
+$controle = isset($_GET['controle']) ? $_GET['controle'] : "Accueil";
 
-require($controle . ".php");
+require("Sondage_" . $controle . ".php");
 
 ?>
