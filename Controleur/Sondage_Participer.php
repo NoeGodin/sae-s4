@@ -1,14 +1,14 @@
 <?php
 
 require('fonctions.php');
-require("../Modele/connectSQL.php");
+require(__DIR__ . '/../Modele/connectSQL.php');
 
 $champs = array("SNom", "SPrenom", "sDateNaissance", "sAdresse", "sCodePostal", "sVille", "sTelephone", 
 "sAliment1","sAliment2","sAliment3","sAliment4","sAliment5","sAliment6","sAliment7","sAliment8","sAliment9","sAliment10");
 
 //Recupération de la liste d'Aliments
 $aliments = "";
-require("../Modele/getAliments.php");
+require(__DIR__ . '/../Modele/getAliments.php');
 foreach ($rows as $row) {
     $aliments = $aliments . "<option value=".$row["im_code"].">".$row["alim_nom_fr"];
 }
@@ -43,6 +43,6 @@ function tousChampsValides($champs) {
 }
 
 
-require("../Vue/TPL/Sondage_Participer.tpl");
+require(__DIR__ . '/../Vue/TPL/Sondage_Participer.tpl');
 
 ?>
