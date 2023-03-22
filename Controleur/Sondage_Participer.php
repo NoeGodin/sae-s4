@@ -22,6 +22,7 @@ if(count($_POST) != 0) {
 function checkForm($champs) {
     if (tousChampsValides($champs)) {
         require("../Modele/ajouterSondageDansBD.php");
+        ajoutDansBD($champs, $connexion);
         echo " <div id='message'>Votre participation a été prise en compte !</div>";
     }
     else {
