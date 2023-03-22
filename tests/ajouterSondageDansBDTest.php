@@ -1,25 +1,5 @@
 <?php
 use PHPUnit\Framework\TestCase;
-$champs = ['SNom', 'SPrenom', 'sNaissance', 'sAdresse', 'sCodePostal', 'sVille', 'sTel', 'sAliment1', 'sAliment2', 'sAliment3', 'sAliment4', 'sAliment5', 'sAliment6', 'sAliment7', 'sAliment8', 'sAliment9', 'sAliment10'];
-$_POST = [
-     'SNom' => 'Godin',
-     'SPrenom' => 'Noé',
-     'sNaissance' => '04/04/2003',
-     'sAdresse' => '143 avenue de Versailles',
-     'sCodePostal' => '75016',
-     'sVille' => 'Paris',
-     'sTel' => '6666666666',
-     'sAliment1' => '10289',
-     'sAliment2' => '27391',
-     'sAliment3' => '12032',
-     'sAliment4' => '15393',
-     'sAliment5' => '21032',
-     'sAliment6' => '13029',
-     'sAliment7' => '9034',
-     'sAliment8' => '20192',
-     'sAliment9' => '19293',
-     'sAliment10' => '17203'
- ];
 require (__DIR__ . '\..\Modele\ajouterSondageDansBD.php');
 
 class ajouterSondageDansBDTest extends TestCase {
