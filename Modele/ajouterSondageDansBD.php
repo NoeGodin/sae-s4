@@ -21,7 +21,7 @@ function ConstructionRequeteSQL($champs)
 function ajoutDansBD($champs, $connexion) {
     $requete = ConstructionRequeteSQL($champs);
     $resultat = $connexion->prepare($requete);
-    $bool = $resultat->execute();
+    $resultat->execute();
 }
 
 ?>

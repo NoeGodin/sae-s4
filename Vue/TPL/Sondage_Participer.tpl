@@ -52,6 +52,7 @@
                     <label for="sTelephone">Numéro de téléphone :</label>
                     <input class="champ" id="sTelephone" name="sTelephone" type="tel" placeholder="+33 1 23 45 67 89"  value="1"/>
                     <button type="submit" id="btnsubmit">Envoyer</button>
+                    <input type="reset">
                 </div>
                 <div id="aliments">
                     <label for="sAliment1">Aliment favori n°1 :</label>
