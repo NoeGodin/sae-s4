@@ -36,10 +36,10 @@
         <form id="formulaire" method="post">
             <div id="conteneurForm">
                 <div id="champs">
-                    <label for="SNomUtilisateur">Nom :</label>
-                    <input class="champ" id="SNom" name="SNom" type="text" placeholder="Brette"/>
-                    <label for="SNom">Prénom :</label>
-                    <input class="champ" id="SPrenom" name="SPrenom" type="text" placeholder="Fan de"/>
+                    <label for="sNomUtilisateur">Nom :</label>
+                    <input class="champ" id="sNom" name="sNom" type="text" placeholder="Brette"/>
+                    <label for="sNom">Prénom :</label>
+                    <input class="champ" id="sPrenom" name="sPrenom" type="text" placeholder="Fan de"/>
                     <label for="sDateNaissance">Date de naissance :</label>
                     <input class="champ" id="sDateNaissance" name="sDateNaissance" type="text" placeholder="04/04/2003"
                         onfocus="(this.type='date')" onfocusout="(this.type='text')"/>
