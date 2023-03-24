@@ -10,12 +10,12 @@
     <meta name="description"
         content="Page permettant aux visiteurs de participer au sondage recueillant les aliments favoris des répondants">
     <!-- Notre CSS -->
-    <link rel="stylesheet" type="text/css" href="../VUE/CSS/commun.css" />
-    <link rel="stylesheet" type="text/css" href="../VUE/CSS/Sondage_Participer.css" />
+    <link rel="stylesheet" type="text/css" href="../Vue/CSS/commun.css" />
+    <link rel="stylesheet" type="text/css" href="../Vue/CSS/Sondage_Participer.css" />
     <!-- Notre JavaScript -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
     <script defer src="../Vue/JS/Background.js"></script>
-    <script defer src="../Vue/JS/CheckSondage.js"></script>
+    <script defer src="../Vue/JS/InputVerif.js"></script>
 </head>
 <header>
     <div id="Bandeau_Superieur">
@@ -37,20 +37,20 @@
             <div id="conteneurForm">
                 <div id="champs">
                     <label for="SNomUtilisateur">Nom :</label>
-                    <input class="champ" id="SNom" name="SNom" type="text" placeholder="Brette" value="1"/>
+                    <input class="champ" id="SNom" name="SNom" type="text" placeholder="Brette"/>
                     <label for="SNom">Prénom :</label>
-                    <input class="champ" id="SPrenom" name="SPrenom" type="text" placeholder="Fan de" value="1"/>
+                    <input class="champ" id="SPrenom" name="SPrenom" type="text" placeholder="Fan de"/>
                     <label for="sDateNaissance">Date de naissance :</label>
                     <input class="champ" id="sDateNaissance" name="sDateNaissance" type="text" placeholder="04/04/2003"
-                        onfocus="(this.type='date')" onfocusout="(this.type='text')"  value="1"/>
+                        onfocus="(this.type='date')" onfocusout="(this.type='text')"/>
                     <label for="sAdresse">Adresse :</label>
-                    <input class="champ" id="sAdresse" name="sAdresse" type="text" placeholder="41, avenue Raphaël"  value="1"/>
+                    <input class="champ" id="sAdresse" name="sAdresse" type="text" placeholder="41, avenue Raphaël"/>
                     <label for="sCodePostal">Code postal :</label>
-                    <input class="champ" id="sCodePostal" name="sCodePostal" type="number" placeholder="75002"  value="1"/>
+                    <input class="champ" id="sCodePostal" name="sCodePostal" type="text" placeholder="75002"/>
                     <label for="sVille">Ville :</label>
-                    <input class="champ" id="sVille" name="sVille" type="text" placeholder="Paris"  value="1"/>
+                    <input class="champ" id="sVille" name="sVille" type="text" placeholder="Paris"/>
                     <label for="sTelephone">Numéro de téléphone :</label>
-                    <input class="champ" id="sTelephone" name="sTelephone" type="tel" placeholder="+33 1 23 45 67 89"  value="1"/>
+                    <input class="champ" id="sTelephone" name="sTelephone" type="tel" placeholder="+33 1 23 45 67 89"/>
                     <button type="submit" id="btnsubmit">Envoyer</button>
                     <input type="reset">
                 </div>
