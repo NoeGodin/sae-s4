@@ -76,7 +76,7 @@ function verifTypes($champs,&$message) {
 }
 
 function verifPersonne($champs,&$message) {
-    require("../Modele/verifPersonneExistante.php");
+    require(__DIR__ . '/../Modele/verifPersonneExistante.php');
     if ($nbLignes==0) {
         return true;
     }
