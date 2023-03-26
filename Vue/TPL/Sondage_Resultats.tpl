@@ -34,9 +34,9 @@
                
                <div id="Tabresultat">
                     <div class="Colresultat" style=border-bottom:solid black 1px;>
-                         <p><span style=color:red;text-decoration:underline>Classement :</span></p>
+                         <p><span style=color:rgb(149,227,255);text-decoration:underline>Classement :</span></p>
                          <p>Aliment :</p>
-                         <p>Nombre mentions :</p>
+                         <p><span style=color:rgb(149,227,255);text-decoration:underline> Nombre mentions :</p>
                     </div>
                <?php
                     echo $colonneResultat;

@@ -147,76 +147,136 @@ body::-webkit-scrollbar-thumb {
 
 /* ----- setting du formulaire */
 
+/* Style pour le formulaire */
+/* Styles pour le formulaire */
 #formulaire {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    font-family: 'Nexa', sans-serif;
+    margin: 0 auto;
+    background-color: #f2f2f247;
+    padding: 20px;
+    border-radius: 10px;
 }
 
-#formulaire input {
+/* Styles pour les champs de formulaire */
+.champ {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 16px;
+}
+
+/* Styles pour les étiquettes de formulaire */
+label {
+    font-weight: bold;
+    display: block;
     margin-bottom: 10px;
 }
 
+#buttons {
+    display: flex;
+    margin-top:25px;
+    justify-content: space-around;
+}
+
+/* Styles pour les boutons de formulaire */
+button[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="reset"] {
+    background-color: rgb(216, 30, 30);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button[type="submit"]:hover {
+    background-color: #45a049;
+}
+input[type="reset"]:hover {
+    background-color: rgb(197, 30, 30);;
+}
+
+/* Styles pour les sélecteurs de formulaire */
+select {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 16px;
+}
+
+/* Styles pour les conteneurs */
 #conteneurForm {
     display: flex;
-    border-radius: 25px;
-    background: linear-gradient(90deg, rgba(0,170,189,1) 0%, rgba(0,188,169,1) 100%);
-    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;  
+    flex-wrap: wrap;
 }
 
 #champs {
-    display: flex;
-    flex-direction: column;
-    font-size: 1rem;
-    padding:20px 25px 10px 20px; /* top right bottom left*/
+    flex-basis: 50%;
+    padding-right: 20px;
 }
 
 #aliments {
-    display: flex;
-    flex-direction: column;
-    font-size: 1rem;
-    padding:20px 20px 10px 25px; /* top right bottom left*/
-}
-
-#btnsubmit {
-    margin-top:auto;
-    margin-bottom: auto;
-    padding: 7px 15px;
-    border-radius: 10px;
-    transition-duration: 0.4s;
-    transition: 300ms ease-in-out;
-    cursor: pointer;
-    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;
-    background-color: #FF6346;
-}
-
-#btnsubmit:hover {
-    border-color: white;
-    background-color: green;
-    color: white;
-    transform:scale(1.2);
+    flex-basis: 50%;
 }
 /* ----- fin des setting du formulaire */
 /* ----- setting page resultat */
-.Colresultat {
-    font-size: 1.3rem;
-    padding:10px;
+#Tabresultat {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60%;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #f2f2f223;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    background-color:rgb(149, 227, 255)
+  }
+  
+  .Colresultat {
+    font-size: 18px;
+    padding: 20px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-}
-
-#Tabresultat {
-    margin-top:1%;
-    background: linear-gradient(90deg, rgba(0,170,189,1) 0%, rgba(0,188,169,1) 100%);
-    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;  
-    display:flex;
-    flex-direction: column;
-    margin-left:auto;
-    margin-right:auto;
-    width:40%;
-    border-radius:15px;
-}
+    width: 100%;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .Colresultat:hover {
+    background-color: #f7f7f7;
+    color: black;
+  }
+  
+  .Colresultat p:first-child {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .Colresultat p:last-child {
+    font-style: italic;
+    color: #999;
+  }
 
 /******************* Media Queries *********************/
 @media all and (max-width: 1100px) {
