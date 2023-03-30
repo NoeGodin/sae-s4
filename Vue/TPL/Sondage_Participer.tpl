@@ -61,61 +61,61 @@
                 </div>
                 <div id="aliments">
                     <label for="sAliment1">Aliment favori n°1 :</label>
-                    <select id=sAliment1 name="sAliment1">
+                    <select class="champ" id=sAliment1 name="sAliment1">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment2">Aliment favori n°2 :</label>
-                    <select id=sAliment2 name="sAliment2">
+                    <select class="champ" id=sAliment2 name="sAliment2">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment3">Aliment favori n°3 :</label>
-                    <select id=sAliment3  name="sAliment3">
+                    <select class="champ" id=sAliment3  name="sAliment3">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment4">Aliment favori n°4 :</label>
-                    <select id=sAliment4  name="sAliment4">
+                    <select class="champ" id=sAliment4  name="sAliment4">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment5">Aliment favori n°5 :</label>
-                    <select id=sAliment5  name="sAliment5">
+                    <select class="champ" id=sAliment5  name="sAliment5">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment6">Aliment favori n°6 :</label>
-                    <select id=sAliment6  name="sAliment6">
+                    <select class="champ" id=sAliment6  name="sAliment6">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment7">Aliment favori n°7 :</label>
-                    <select id=sAliment7  name="sAliment7">
+                    <select class="champ" id=sAliment7  name="sAliment7">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment8">Aliment favori n°8 :</label>
-                    <select id=sAliment8  name="sAliment8">
+                    <select class="champ" id=sAliment8  name="sAliment8">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment9">Aliment favori n°9 :</label>
-                    <select id=sAliment9  name="sAliment9">
+                    <select class="champ" id=sAliment9  name="sAliment9">
                         <?php
                             echo $aliments;
                         ?>
                     </select>
                     <label for="sAliment10">Aliment favori n°10 :</label>
-                    <select id=sAliment10  name="sAliment10">
+                    <select class="champ" id=sAliment10  name="sAliment10">
                         <?php
                             echo $aliments;
                         ?>

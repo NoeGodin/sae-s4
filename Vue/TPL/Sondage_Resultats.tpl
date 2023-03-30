@@ -35,7 +35,7 @@
                <div id="Tabresultat">
                     <div class="Colresultat" style=border-bottom:solid black 1px;>
                          <p>Classement :</p>
-                         <p><span style=font-size:30px;>Aliment :</span></p>
+                         <p>Aliment :</p>
                          <p> Nombre mentions :</p>
                     </div>
                <?php
