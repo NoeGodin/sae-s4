@@ -22,6 +22,13 @@ function setInputFilter(textbox, inputFilter, errMsg) {
     });
   }
 
+  function setBouton() {
+    btnsubmit.style.backgroundColor = "grey";
+    btnsubmit.disabled= true;
+}
+
+
+
 setInputFilter(document.getElementById("sNom"), function(value) {
   return /^([^0-9]*)$/i.test(value); }, "Doit utiliser des caractères latins");
 
@@ -48,3 +55,31 @@ setInputFilter(document.getElementById("sTelephone"), function(value) {
 
 setInputFilter(document.getElementById("sTelephone"), function(value) {
   return /^(?!\s*$).{10,20}$/.test(value); }, "Minimum 10 caractères, maximum 20 caractères");
+
+const formulaire = document.getElementById("formulaire");
+const btnsubmit = document.getElementById("btnsubmit");
+
+formulaire.addEventListener("change", () => {
+  const champs = document.querySelectorAll(".champ");
+  const valeurs = new Set();
+
+  const champsRemplis = Array.from(champs).every((champ) => champ.value);
+
+  Array.from(champs)
+    .filter((champ) => champ.tagName === "SELECT")
+    .forEach((select) => {
+      valeurs.add(select.value);
+    });
+  const selectDifferents = valeurs.size === 10;
+
+  if (champsRemplis && selectDifferents) {
+    btnsubmit.style.backgroundColor = "green";
+    btnsubmit.disabled= false;
+  } else {
+    btnsubmit.style.backgroundColor = "grey";
+    btnsubmit.disabled= true;
+  }
+});
+
+setBouton();
+

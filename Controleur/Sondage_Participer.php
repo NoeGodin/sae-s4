@@ -26,7 +26,7 @@ function checkForm($champs) {
     if (tousChampsValides($champs)) {
         require("../Modele/ajouterSondageDansBD.php");
         ajoutDansBD($champs, $connexion);
-        $message="Formulaire invalide ! Votre participation a été prise en compte !</div>";
+        $message="Votre participation a été prise en compte !";
     }
 }
 
@@ -83,7 +83,7 @@ function verifPersonne($champs) {
     if ($nbLignes==0) {
         return true;
     }
-    $message.="Formulaire invalide ! Vous avez déjà participé à ce sondage !";
+    $message.="Vous avez déjà participé à ce sondage !";
     return false;
 }
 
