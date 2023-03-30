@@ -13,7 +13,7 @@ foreach ($rows as $row) {
     $aliments = $aliments . "<option value=".$row["im_code"].">".$row["alim_nom_fr"];
 }
 
-$message = "Formulaire invalide !";
+$message = "";
 
 //Si le formulaire a été envoyé
 if(count($_POST) != 0) {
@@ -26,7 +26,7 @@ function checkForm($champs) {
     if (tousChampsValides($champs)) {
         require("../Modele/ajouterSondageDansBD.php");
         ajoutDansBD($champs, $connexion);
-        $message="Votre participation a été prise en compte !</div>";
+        $message="Formulaire invalide ! Votre participation a été prise en compte !</div>";
     }
 }
 
@@ -35,7 +35,7 @@ function champValide($champ) {
     if (isset($_POST[$champ]) and $_POST[$champ] != "") {
         return true;
     }
-    $message.="Vous avez le champ ".substr($champ,1)." vide !";
+    $message.="Formulaire invalide ! Vous avez le champ ".substr($champ,1)." vide !";
     return false;
 }
 
@@ -62,7 +62,7 @@ function verifAliments($aliments) {
     if (count($aliments) === count(array_flip($aliments))) {
         return true;
     }
-    $message.="Vous avez choisi plusieurs fois le même aliment !";
+    $message.="Formulaire invalide ! Vous avez choisi plusieurs fois le même aliment !";
     return false;
 }
 
@@ -83,7 +83,7 @@ function verifPersonne($champs) {
     if ($nbLignes==0) {
         return true;
     }
-    $message.="Vous avez déjà participé à ce sondage !";
+    $message.="Formulaire invalide ! Vous avez déjà participé à ce sondage !";
     return false;
 }
 
