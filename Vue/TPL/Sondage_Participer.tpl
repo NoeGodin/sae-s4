@@ -39,7 +39,7 @@
                     <label for="sNomUtilisateur">Nom :</label>
                     <input class="champ" id="sNom" name="sNom" type="text" placeholder="Brette"/>
                     <label for="sNom">Prénom :</label>
-                    <input class="champ" id="sPrenom" name="sPrenom" type="text" placeholder="Fan de"/>
+                    <input class="champ" id="sPrenom" name="sPrenom" type="text" placeholder="Denis"/>
                     <label for="sDateNaissance">Date de naissance :</label>
                     <input class="champ" id="sDateNaissance" name="sDateNaissance" type="text" placeholder="04/04/2003"
                         onfocus="(this.type='date')" onfocusout="(this.type='text')"/>
