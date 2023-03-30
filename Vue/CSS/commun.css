@@ -268,13 +268,14 @@ select {
   }
   
   .Colresultat p:first-child {
-    font-size: 20px;
+    font-size: 30px;
     font-weight: bold;
+    text-decoration:underline
   }
   
   .Colresultat p:last-child {
-    font-style: italic;
-    color: #999;
+    font-size: 30px;
+    font-weight: italic;
   }
 
 /******************* Media Queries *********************/
