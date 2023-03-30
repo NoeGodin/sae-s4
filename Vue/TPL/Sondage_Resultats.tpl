@@ -16,7 +16,7 @@
 </head>
 <header>
      <div id="Bandeau_Superieur">
-          <p>Résultats du sondage</p>
+          <p id="titre">Résultats du sondage</p>
      </div>
 
      <div id="Navbar">

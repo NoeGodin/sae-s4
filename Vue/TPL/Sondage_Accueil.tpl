@@ -14,8 +14,9 @@
    </head>
    <header>
      <div id="Bandeau_Superieur">
-          <p>Bienvenue sur la page Sondage !</p>
+          <p id="titre">Bienvenue sur la page Sondage !</p>
      </div>
+
 
      <div id="Navbar">
         <ul>
@@ -25,11 +26,12 @@
      </div>
    </header>
    <body>
+
      <div id="Contenu_Page">
           <div id="Desc_Page">
                <p>Cette partie du site est consacrée aux sondages</p>
-               <p>Vous trouverez un sondage permettant de voter pour vos 10 aliments préférés en cliquant sur l'onglet : <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Participer" title="Page pour participer au sondage" style=color:white>"Participer au sondage".</a></span></p>
-               <p>Vous pouvez également consulter les résultats de ce même sondage en cliquant sur l'onglet <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Resultats" title="Page pour consulter les résultats du sondage" style=color:white>"Consulter les résultats du sondage".</a></span></p>
+               <p>Vous trouverez un sondage permettant de voter pour vos 10 aliments préférés en cliquant sur l'onglet : <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Participer" title="Page pour participer au sondage">"Participer au sondage".</a></span></p>
+               <p>Vous pouvez également consulter les résultats de ce même sondage en cliquant sur l'onglet <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Resultats" title="Page pour consulter les résultats du sondage">"Consulter les résultats du sondage".</a></span></p>
           </div>
      </div>
    </body>

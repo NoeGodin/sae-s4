@@ -19,7 +19,7 @@
 </head>
 <header>
     <div id="Bandeau_Superieur">
-        <p>Veuillez remplir ce formulaire pour participer au sondage</p>
+        <p id="titre">Veuillez remplir ce formulaire pour participer au sondage</p>
     </div>
 
     <div id="Navbar">
