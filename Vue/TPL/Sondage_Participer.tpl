@@ -55,6 +55,9 @@
                         <button type="submit" id="btnsubmit">Envoyer</button>
                         <input type="reset">
                     </div>
+                    <br><br><br><br>
+                            <?php echo "<font color=\"#FF0000\"> $message </font>"; ?>
+                    </p>
                 </div>
                 <div id="aliments">
                     <label for="sAliment1">Aliment favori n°1 :</label>

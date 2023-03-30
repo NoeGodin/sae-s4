@@ -8,6 +8,6 @@ $(document).ready(function(){
 function nouveauBackground(valeur){
     document.body.style.backgroundImage = "url('../Vue/sources/decor("+ valeur +").jpg')";
 }
-function randomIntFromInterval(min, max) { // min and max included
+function randomIntFromInterval(min, max) {
     return Math.floor(Math.random() * (max - min + 1) + min);
 }
