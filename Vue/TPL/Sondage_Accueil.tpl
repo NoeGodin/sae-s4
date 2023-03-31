@@ -13,6 +13,7 @@
        <script defer src="../Vue/JS/Background.js"></script>
    </head>
    <header>
+     
      <div id="Bandeau_Superieur">
           <p id="titre">Bienvenue sur la page Sondage !</p>
      </div>
@@ -32,7 +33,9 @@
                <p>Cette partie du site est consacrée aux sondages</p>
                <p>Vous trouverez un sondage permettant de voter pour vos 10 aliments préférés en cliquant sur l'onglet : <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Participer" title="Page pour participer au sondage">"Participer au sondage".</a></span></p>
                <p>Vous pouvez également consulter les résultats de ce même sondage en cliquant sur l'onglet <span style=text-decoration:underline><a href="../Controleur/index.php?controle=Resultats" title="Page pour consulter les résultats du sondage">"Consulter les résultats du sondage".</a></span></p>
+               <p>Si vous souhaitez aller sur notre page d'accueil du Grand Guéret, cliquez ici ! <span style=text-decoration:underline><a href="../../site/html/PagePrincipale.html" title="Page principale du Grand Guéret"> Retour au site principal ! </a></span></p>
           </div>
      </div>
+     
    </body>
 </html>
